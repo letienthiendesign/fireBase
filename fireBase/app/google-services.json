@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "13094918288",
+    "firebase_url": "https://fir-18b88-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fir-18b88",
+    "storage_bucket": "fir-18b88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13094918288:android:018cf87bab8150f7656015",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADLXp8Fq9izCA4cqGAuLqwujohNq6cUFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
